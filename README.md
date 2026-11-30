@@ -61,8 +61,7 @@ pip install "httpx[http2]" lxml beautifulsoup4 seleniumbase   # optional: Downlo
 
 ## Folder layout
 
-Next to the app:
-
+From Source:
 ```
 X-Zip Manager/
 ├── xzip_manager.py
