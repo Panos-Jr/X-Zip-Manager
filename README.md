@@ -132,13 +132,9 @@ Settings are saved to `xzip_manager.json` next to the app.
 
 ## Building an executable
 
-Use a PyInstaller `--onedir` build, not `--onefile`, so `exiso.exe` and the other files can sit next to the executable:
+Run `build.bat`
 
-```bash
-pyinstaller --onedir --windowed --name "X-Zip Manager" xzip_manager.py
-```
-
-Then copy `exiso.exe`, `sites.json` and any optional folders into the output folder.
+Then copy `exiso.exe`, `sites.json`, and any optional folders/files into the output folder.
 
 ## Credits
 
