@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Vimm's Lair",
+    "description": "Long-standing ROM archive with a dedicated Xbox 360 vault, including digital/XBLA titles.",
+    "query_url": "https://vimm.net/vault/?p=list&q=",
+    "url": "https://vimm.net"
+  },
+  {
+    "name": "Rom Hustler",
+    "description": "ROM site covering multiple consoles, including Xbox 360.",
+    "query_url": "https://romhustler.org/roms/search?query=",
+    "url": "https://romhustler.org"
+  },
+  {
+    "name": "Romulation",
+    "description": "Community-driven ROM archive with Xbox 360 sections.",
+    "query_url": "https://www.romulation.org/roms/search?query=",
+    "url": "https://www.romulation.org"
+  },
+  {
+    "name": "BlueRoms",
+    "description": "ROM search engine covering multiple platforms.",
+    "query_url": "https://www.blueroms.ws/search?g=0&p=0&q=",
+    "url": "https://www.blueroms.ws"
+  },
+  {
+    "name": "RomsPure",
+    "description": "ROM archive with Xbox 360 listings.",
+    "query_url": "https://romspure.cc/?s=",
+    "url": "https://romspure.cc"
+  },
+  {
+    "name": "EpicRoms",
+    "description": "ROM site covering Xbox 360 and other consoles.",
+    "query_url": "https://epicroms.net/?s=",
+    "url": "https://epicroms.net"
+  },
+  {
+    "name": "GOG Games",
+    "description": "GOG games archive (PC, but included as a fallback for cross-platform titles).",
+    "query_url": "https://gog-games.to/?search=",
+    "url": "https://gog-games.to"
+  }
+]

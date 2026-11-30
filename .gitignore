@@ -1,0 +1,6 @@
+assets/
+dist/
+build/
+__pycache__/
+*.spec
+*.7z

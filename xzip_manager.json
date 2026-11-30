@@ -1,0 +1,19 @@
+{
+  "games_dir": "C:\\Users\\Panos\\Documents\\X-Zip Manager\\Games",
+  "exiso_path": "",
+  "extractor_path": "",
+  "skip_sysupdate": true,
+  "auto_shorten": true,
+  "watch_folder": true,
+  "auto_extract": false,
+  "chain_archives": true,
+  "flatten_archives": true,
+  "delete_iso_after": false,
+  "delete_archive_after": false,
+  "drive_games_folder": "Games",
+  "eject_after": false,
+  "last_drive": "",
+  "setup_done": true,
+  "extracted": {},
+  "window": "1280x800"
+}
