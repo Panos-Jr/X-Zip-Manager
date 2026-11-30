@@ -64,13 +64,15 @@ pip install "httpx[http2]" lxml beautifulsoup4 seleniumbase   # optional: Downlo
 Next to the app:
 
 ```
-X-Zip/
+X-Zip Manager/
 ├── xzip_manager.py
 ├── game_parse.py          # used by Downloads › Site search
 ├── sites.json             # sites searched by game_parse
 ├── exiso.exe
 ├── 7z.exe                 # optional, if 7-Zip isn't installed
+├── 7z.dll                 # optional, if 7-Zip isn't installed
 ├── titleids.json          # optional extra Title ID names
+├── xzip_manager.json          # settings file generated automatically
 ├── $SystemUpdate/         # optional, for Console setup
 ├── exploit/               # optional, for Console setup
 └── Games/                 # your library (location can be changed in Settings)
