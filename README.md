@@ -50,7 +50,7 @@ pip install "httpx[http2]" lxml beautifulsoup4 seleniumbase   # optional: Downlo
 
 ## Getting started
 
-1. Put `exiso.exe` next to `xzip_manager.py`. If you're running the Console setup, put the `$SystemUpdate` and `exploit` folders there too.
+1. Put `assets` (if you don't have it download it here, <a href=''>assets.rar</a> ) folder next to `xzip_manager.py`.
 2. Run the app:
    ```bash
    python xzip_manager.py
