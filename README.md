@@ -2,9 +2,7 @@
 
 A desktop app for Xbox 360 homebrew. It walks you through Bad Update setup, extracts your game backups (ISO, ZIP, RAR, 7Z) with extract-xiso, and copies them to a FAT32 USB drive laid out for Aurora.
 
-<img width="1364" height="733" alt="image" src="https://github.com/user-attachments/assets/3ca85135-3cf9-4571-8b1e-7ac4646ef045" />
-
-
+![X-Zip Manager library](docs/library.png)
 
 ## Features
 
@@ -50,7 +48,7 @@ pip install "httpx[http2]" lxml beautifulsoup4 seleniumbase   # optional: Downlo
 
 ## Getting started
 
-1. Put `assets` (if you don't have it download it here, <a href=''>assets.rar</a> ) folder next to `xzip_manager.py`.
+1. Put `exiso.exe` next to `xzip_manager.py`. If you're running the Console setup, put the `$SystemUpdate` and `exploit` folders there too.
 2. Run the app:
    ```bash
    python xzip_manager.py
