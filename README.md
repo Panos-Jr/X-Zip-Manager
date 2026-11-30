@@ -135,7 +135,7 @@ Settings are saved to `xzip_manager.json` next to the app.
 Use a PyInstaller `--onedir` build, not `--onefile`, so `exiso.exe` and the other files can sit next to the executable:
 
 ```bash
-pyinstaller --onedir --windowed --name "X-Zip Manager" --icon xzip.ico xzip_manager.py
+pyinstaller --onedir --windowed --name "X-Zip Manager" xzip_manager.py
 ```
 
 Then copy `exiso.exe`, `sites.json` and any optional folders into the output folder.
@@ -144,8 +144,7 @@ Then copy `exiso.exe`, `sites.json` and any optional folders into the output fol
 
 - [extract-xiso](https://github.com/XboxDev/extract-xiso), the XboxDev project that does the actual ISO extraction
 - Bad Update, XeUnshackle and Aurora, by their respective authors
-- [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) for the interface
-
+- 
 ## Disclaimer
 
 X-Zip Manager isn't affiliated with Microsoft or Xbox. Only download, extract and play games you have the right to use; the Downloads page doesn't change that. Don't connect to Xbox Live while using Bad Update. Modifying your console is at your own risk.
