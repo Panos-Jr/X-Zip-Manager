@@ -2,7 +2,8 @@
 
 A desktop app for Xbox 360 homebrew. It walks you through Bad Update setup, extracts your game backups (ISO, ZIP, RAR, 7Z) with extract-xiso, and copies them to a FAT32 USB drive laid out for Aurora.
 
-![X-Zip Manager library](docs/library.png)
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/b347988b-507d-48f3-9326-d0c0fe99fe82" />
+
 
 ## Features
 
